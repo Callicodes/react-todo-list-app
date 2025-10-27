@@ -54,7 +54,7 @@ export default function Todolist() {
             display: 'flex', justifyContent: 'center', flexDirection: "column", alignItems: "center", m: 3,
         }}>
             <Typography variant="h2" component="h1" sx={{ flexGrow: 1 }}>
-                React Todos
+                Todo Today
             </Typography>
 
             <List sx={{ width: '100%', maxWidth: 360, bgcolor: 'background.paper' }}>
